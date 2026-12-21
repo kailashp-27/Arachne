@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CosmeticDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/cosmetic_definition.gd" id="1_mbjgn"]
+
+[resource]
+script = ExtResource("1_mbjgn")
+id = "cosmetic_0"
+title = "Riverglass"
+tint = Color(0.54509807, 0.8627451, 0.83137256, 1)

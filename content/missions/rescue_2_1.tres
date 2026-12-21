@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MissionDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/mission_definition.gd" id="1_jbqgn"]
+
+[resource]
+script = ExtResource("1_jbqgn")
+id = "rescue_2_1"
+title = "A Shrinekeeper's Way Home II"
+description = "Bring a stranded citizen to a safe rooftop. Carrying reduces air control by 35%%. Hard ground impacts fail the rescue. Fragile load: avoid hard ground impacts."
+kind = "rescue"
+district = 2
+spawn = Vector3(208, 46.4, 240)
+stops = PackedVector3Array(208, 46.4, 208, 304, 49.4, 48)
+time_limit = 125.0
+fragile = true
+carry_control = 0.65

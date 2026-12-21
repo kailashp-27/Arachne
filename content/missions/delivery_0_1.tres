@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/mission_definition.gd" id="1_x6kfh"]
+
+[resource]
+script = ExtResource("1_x6kfh")
+id = "delivery_0_1"
+title = "Dyer's Promise II"
+description = "Carry the city's letters and lanterns between rooftops. Stay airborne for a style bonus. Fragile load: avoid hard ground impacts."
+spawn = Vector3(-304, 25.4, 240)
+stops = PackedVector3Array(-304, 25.4, 208, -208, 22.4, 48, -176, 16.4, -80)
+time_limit = 105.0
+fragile = true
+carry_control = 0.9

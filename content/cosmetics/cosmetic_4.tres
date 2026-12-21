@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CosmeticDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/cosmetic_definition.gd" id="1_mj3yc"]
+
+[resource]
+script = ExtResource("1_mj3yc")
+id = "cosmetic_4"
+title = "Sunfire"
+category = "trail"
+threshold = 45
+tint = Color(1, 0.6901961, 0.43137255, 1)

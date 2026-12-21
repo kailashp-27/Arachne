@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CosmeticDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/cosmetic_definition.gd" id="1_8ddyy"]
+
+[resource]
+script = ExtResource("1_8ddyy")
+id = "cosmetic_2"
+title = "Moonspun"
+category = "outfit"
+threshold = 20
+tint = Color(0.75686276, 0.78431374, 1, 1)

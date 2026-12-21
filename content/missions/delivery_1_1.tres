@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MissionDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/mission_definition.gd" id="1_xcrvu"]
+
+[resource]
+script = ExtResource("1_xcrvu")
+id = "delivery_1_1"
+title = "Canal Letters II"
+description = "Carry the city's letters and lanterns between rooftops. Stay airborne for a style bonus. Fragile load: avoid hard ground impacts."
+district = 1
+spawn = Vector3(-48, 37.4, 240)
+stops = PackedVector3Array(-48, 31.4, 208, 48, 37.4, 48, 80, 31.4, -80)
+time_limit = 115.0
+fragile = true
+carry_control = 0.9

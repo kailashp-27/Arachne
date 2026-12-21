@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/mission_definition.gd" id="1_vhi0a"]
+
+[resource]
+script = ExtResource("1_vhi0a")
+id = "delivery_1_0"
+title = "Canal Letters"
+description = "Carry the city's letters and lanterns between rooftops. Stay airborne for a style bonus."
+district = 1
+spawn = Vector3(-48, 37.4, 240)
+stops = PackedVector3Array(-48, 31.4, 208, 48, 37.4, 48)
+time_limit = 130.0
+carry_control = 0.9

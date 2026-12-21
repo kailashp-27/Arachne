@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CosmeticDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/cosmetic_definition.gd" id="1_ksjf3"]
+
+[resource]
+script = ExtResource("1_ksjf3")
+id = "cosmetic_1"
+title = "Rose of Dusk"
+category = "trail"
+threshold = 10
+tint = Color(0.90588236, 0.6509804, 0.72156864, 1)

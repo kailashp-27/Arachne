@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="CityDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/city_definition.gd" id="1_x27hk"]
+
+[resource]
+script = ExtResource("1_x27hk")
+district_names = PackedStringArray("Loom Quarter", "Canal Ward", "Crown Heights")

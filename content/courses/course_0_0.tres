@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CourseDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/course_definition.gd" id="1_v64af"]
+
+[resource]
+script = ExtResource("1_v64af")
+id = "course_0_0"
+title = "The First Thread"
+description = "Link the rooftops of Loom Quarter. Six gates, one unbroken thread."
+spawn = Vector3(-304, 25.4, 272)
+gates = PackedVector3Array(-304, 26.9, 262, -304, 29, 208, -272, 29, 144, -208, 26, 80, -208, 26, 16, -176, 20, -48)
+medals = Vector3(34, 53, 85)

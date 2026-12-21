@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CourseDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/course_definition.gd" id="1_ck242"]
+
+[resource]
+script = ExtResource("1_ck242")
+id = "course_1_0"
+title = "Water & Silk"
+description = "Link the rooftops of Canal Ward. Six gates, one unbroken thread."
+district = 1
+spawn = Vector3(-48, 34.4, 272)
+gates = PackedVector3Array(-48, 35.9, 262, -48, 35, 208, -16, 44, 144, 48, 41, 80, 48, 44, 16, 80, 38, -48)
+medals = Vector3(40, 60, 94)

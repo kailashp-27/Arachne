@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CosmeticDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/cosmetic_definition.gd" id="1_opvny"]
+
+[resource]
+script = ExtResource("1_opvny")
+id = "cosmetic_5"
+title = "The Golden Loom"
+category = "outfit"
+threshold = 60
+tint = Color(1, 0.8901961, 0.6431373, 1)

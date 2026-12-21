@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/mission_definition.gd" id="1_7hqwl"]
+
+[resource]
+script = ExtResource("1_7hqwl")
+id = "rescue_0_0"
+title = "Above the Workshop"
+description = "Bring a stranded citizen to a safe rooftop. Carrying reduces air control by 35%%. Hard ground impacts fail the rescue."
+kind = "rescue"
+spawn = Vector3(-304, 25.4, 240)
+stops = PackedVector3Array(-304, 25.4, 208, -208, 22.4, 48)
+time_limit = 120.0
+carry_control = 0.65

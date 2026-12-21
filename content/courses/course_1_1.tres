@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CourseDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/course_definition.gd" id="1_rgyps"]
+
+[resource]
+script = ExtResource("1_rgyps")
+id = "course_1_1"
+title = "The Bridgekeeper"
+description = "Link the rooftops of Canal Ward. Six gates, one unbroken thread."
+district = 1
+spawn = Vector3(-48, 37.4, -48)
+gates = PackedVector3Array(-48, 38.9, -38, -48, 44, 16, -16, 41, 80, 48, 32, 144, 48, 38, 208, 80, 35, 272)
+medals = Vector3(44, 65, 94)

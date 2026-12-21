@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ChaseDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/chase_definition.gd" id="1_1rha8"]
+
+[resource]
+script = ExtResource("1_1rha8")
+id = "escape_2"
+title = "Outrun the Sentinel · 3"
+description = "Stay ahead of the sentinel. Break contact before its capture meter fills."
+kind = "escape"
+district = 2
+spawn = Vector3(240, 43.4, 240)
+route = PackedVector3Array(240, 56, 224, 240, 62, 96, 304, 62, -32, 336, 56, 96, 304, 56, 256)
+speed = 19.0
+duration = 80.0
+required_lock = 14.0

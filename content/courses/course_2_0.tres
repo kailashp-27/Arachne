@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CourseDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/course_definition.gd" id="1_yxnv7"]
+
+[resource]
+script = ExtResource("1_yxnv7")
+id = "course_2_0"
+title = "A Golden Ascent"
+description = "Link the rooftops of Crown Heights. Six gates, one unbroken thread."
+district = 2
+spawn = Vector3(208, 46.4, 272)
+gates = PackedVector3Array(208, 47.9, 262, 208, 50, 208, 240, 50, 144, 304, 50, 80, 304, 50, 16, 336, 47, -48)
+medals = Vector3(46, 67, 103)

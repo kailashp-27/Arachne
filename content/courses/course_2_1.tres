@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CourseDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/course_definition.gd" id="1_1q40s"]
+
+[resource]
+script = ExtResource("1_1q40s")
+id = "course_2_1"
+title = "Crown of the Weaver"
+description = "Link the rooftops of Crown Heights. Six gates, one unbroken thread."
+district = 2
+spawn = Vector3(208, 49.4, -48)
+gates = PackedVector3Array(208, 50.9, -38, 208, 53, 16, 240, 53, 80, 304, 44, 144, 304, 47, 208, 336, 47, 272)
+medals = Vector3(50, 72, 103)

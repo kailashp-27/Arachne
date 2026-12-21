@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ChaseDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/chase_definition.gd" id="1_d017s"]
+
+[resource]
+script = ExtResource("1_d017s")
+id = "pursuit_0"
+title = "Follow the Bronze Bird · 1"
+description = "Keep the sentinel visible and close to fill the lock meter."
+spawn = Vector3(-272, 22.4, 240)
+route = PackedVector3Array(-272, 35, 224, -272, 38, 96, -208, 32, -32, -176, 32, 96, -208, 29, 256)
+speed = 13.0
+duration = 60.0
+contact_distance = 48.0
+required_lock = 10.0

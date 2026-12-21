@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MissionDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/mission_definition.gd" id="1_gdj6m"]
+
+[resource]
+script = ExtResource("1_gdj6m")
+id = "delivery_2_0"
+title = "The Last Lantern"
+description = "Carry the city's letters and lanterns between rooftops. Stay airborne for a style bonus."
+district = 2
+spawn = Vector3(208, 46.4, 240)
+stops = PackedVector3Array(208, 46.4, 208, 304, 49.4, 48)
+time_limit = 140.0
+carry_control = 0.9

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MissionDefinition" format=3]
+
+[ext_resource type="Script" path="res://src/content/mission_definition.gd" id="1_munw2"]
+
+[resource]
+script = ExtResource("1_munw2")
+id = "rescue_1_0"
+title = "The Flood Watch"
+description = "Bring a stranded citizen to a safe rooftop. Carrying reduces air control by 35%%. Hard ground impacts fail the rescue."
+kind = "rescue"
+district = 1
+spawn = Vector3(-48, 37.4, 240)
+stops = PackedVector3Array(-48, 31.4, 208, 48, 37.4, 48)
+time_limit = 130.0
+carry_control = 0.65
